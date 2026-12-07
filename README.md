@@ -26,9 +26,9 @@ Here are some ideas to get you started:
     <td width="50%" valign="top" style="padding: 15px;">
       <h3>🪪 Sobre Mim</h3>
       <ul>
-        <li><b>Nome:</b> [Seu Nome Completo]</li>
-        <li><b>Idade:</b> [Sua Idade] anos</li>
-        <li><b>Local:</b> [Sua Cidade] - [Seu Estado]</li>
+        <li><b>Nome:</b> [Amanda]</li>
+        <li><b>Idade:</b> [15] anos</li>
+        <li><b>Local:</b> [São jóse] - [Santa Catarina]</li>
         <li><b>Status:</b> 🟢 Explorando o universo do código!</li>
       </ul>
     </td>
